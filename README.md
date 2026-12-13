@@ -1,30 +1,54 @@
-## Hi there <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
-- 🌏 I am studying at the Department of Computer Engineering in Türkiye.
-- 💻 I upload the works that are important for my own development here. 
-- 📈 I am trying to put forward projects from different fields in order to be more clear in the field in which I want to progress.
-<p>
+<p align="center"><img src="assets/leylifer.gif" width="680" alt="Hi, I’m Leylifer"></p>
 
-<a href="https://www.cprogramming.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/c-original.svg" alt="C" height="25" /></a>  
+## About me
 
-<a href="https://github.com/leyliferKesici?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/leyliferKesici?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/leyliferKesici?tab=followers">
-    <img alt="Followers" src="https://custom-icon-badges.demolab.com/github/followers/leyliferKesici?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white" />
-  </a>
-<p>
-<a href="https://instagram.com/leyl_fer" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
+<img align="right" src="assets/coding.png" width="96" alt="">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leylifer-kesici-b74a0237b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+I’m a second-year Computer Engineering student at Bilecik Şeyh Edebali University in Türkiye. I build Android apps and websites, and I’m exploring data analysis and machine learning.
 
-</p>
+<br clear="right">
 
-<p align="right">
-  <img width="100" height="100" alt="ben_animated" src="https://github.com/user-attachments/assets/927339c7-bf19-4a9c-bc34-b621b2df57ca"/>
-</p>
+## Languages & tools
 
+<img src="https://skillicons.dev/icons?i=c,java,python,html,css,js,git,arduino,opencv&amp;perline=9" width="360" alt="C, Java, Python, HTML, CSS, JavaScript, Git, Arduino and OpenCV">
 
+I’ve also used MediaPipe for hand tracking and Jetpack Compose for Android interfaces.
+
+## Currently learning
+
+<img align="right" src="assets/tea.png" width="72" alt="">
+
+SQL · Kotlin · Data analysis with Python
+
+<br clear="right">
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/leyliferKesici/kampusNabzi"><img src="assets/projects/kampus.jpg" width="100%" alt="Kampüsün Nabzı repository"></a>
+<br><strong><a href="https://github.com/leyliferKesici/kampusNabzi">Kampüsün Nabzı</a></strong> · Android
+<p>Students can ask for help anonymously and find events on a campus map. I designed the Android interface, connected it to our API and tested the app.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://bbclub.space/"><img src="assets/projects/bbclub.jpg" width="100%" alt="Visit the BBClub website"></a>
+<br><strong><a href="https://bbclub.space/">BBClub</a></strong> · Web
+<p>I designed and built our student club’s website from scratch. Students can browse events and read announcements on mobile or desktop.</p>
+</td>
+</tr>
+</table>
+
+## GitHub activity
+
+![Public repositories and language distribution](https://raw.githubusercontent.com/leyliferKesici/leyliferKesici/profile-visuals/stats.svg)
+
+![Contribution calendar with a purple snake](https://raw.githubusercontent.com/leyliferKesici/leyliferKesici/profile-visuals/snake.svg)
+
+---
+
+<img align="right" src="assets/sleep.png" width="96" alt="">
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/leylifer-kesici-b74a0237b/)
+
+<br clear="right">

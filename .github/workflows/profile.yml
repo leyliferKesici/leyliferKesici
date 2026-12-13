@@ -1,0 +1,37 @@
+name: Profile visuals
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * *'
+  push:
+    branches: [main, feature/profile-redesign]
+    paths: ['.github/profile.py', '.github/workflows/profile.yml']
+permissions:
+  contents: write
+concurrency: profile-visuals
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Draw project cards and contribution snake
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/profile.py
+      - name: Publish only SVGs to profile-visuals
+        run: |
+          set -eu
+          if git ls-remote --exit-code origin refs/heads/profile-visuals; then
+            git fetch --depth=1 origin refs/heads/profile-visuals
+            git switch --detach FETCH_HEAD
+          else
+            git switch --orphan profile-visuals
+          fi
+          cp rendered/stats.svg rendered/snake.svg .
+          git add -- stats.svg snake.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile visuals'
+          git push origin HEAD:refs/heads/profile-visuals
